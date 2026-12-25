@@ -1104,3 +1104,6 @@ with `pytest -q test`.
 orjson was written by ijl <<ijl@mailbox.org>>, copyright 2018 - 2026, with
 some source files available under the Mozilla Public License 2.0 and some
 available under your choice of the Apache 2 license or MIT license.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-H1 -->
